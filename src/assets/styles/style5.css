@@ -14,12 +14,10 @@ body {
     min-height: 100vh;
 }
 
-/* Скрытый чекбокс */
 .burger-checkbox {
     display: none;
 }
 
-/* ШАПКА (Desktop Base) */
 .header {
     position: relative;
     top: 24px;
@@ -106,12 +104,10 @@ body {
     color: #1F3F68;
 }
 
-/* На десктопе бургер скрыт */
 .header__burger {
     display: none;
 }
 
-/* HERO / INTRO (Desktop Base) */
 .intro {
     width: 100%;
     max-width: 1280px;
@@ -214,12 +210,10 @@ body {
     background-size: 20px 14px;
 }
 
-/* Коллаж картинок скрыт на десктопе */
 .intro-image {
     display: none;
 }
 
-/* УСЛУГИ */
 .services {
     display: flex;
     justify-content: space-between;
@@ -300,7 +294,6 @@ body {
     margin-left: 20px;
 }
 
-/* ПОДВАЛ */
 .footer {
     width: calc(100% - 40px);
     margin: auto auto auto auto;
@@ -379,7 +372,6 @@ body {
     .header-brand { justify-self: center; }
     .header-brand img { height: 20px; }
 
-    /* Скрываем меню и лишние контакты по умолчанию */
     .main-nav { display: none; }
     .header-dropdown { display: none; }
     
@@ -570,7 +562,6 @@ body {
         gap: 10px;
     }
 
-    /* HERO PHONE */
     .intro {
         display: flex;
         flex-direction: column;
