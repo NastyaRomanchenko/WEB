@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IT WEBSITE lab5</title>
-    <link rel="stylesheet" href="src/assets/styles/style5.css">
+    <link rel="stylesheet" href="src/assets/styles/style6.css">
 </head>
 <body>
 
@@ -13,9 +13,9 @@
     <header class="header">
         <label for="burger-toggle" class="header__burger" aria-label="Открыть меню">
             <img src="src/assets/img/menu.webp" alt="Меню" class="burger-icon-open">
-            <span class="burger-icon-close">✕</span> <!-- Крестик для закрытия -->
+            <span class="burger-icon-close">✕</span>
         </label>
-        
+
         <a href="#" class="header-brand">
             <img src="src/assets/img/IT WEBSITE.png" alt="Логотип">
         </a>
@@ -31,10 +31,10 @@
         </nav>
 
         <div class="header-info">
-             <div class="header-dropdown">
+            <div class="header-dropdown">
                 <a href="tel:+71111111111" class="info-phone">+7 (111) 111-11-11</a>
             </div>
-             <div class="header-dropdown">
+            <div class="header-dropdown">
                 <a href="tel:+71111111111" class="info-phones">+7 (111) 111-11-11</a>
             </div>
             <a href="mailto:company@mail.com" class="info-email">itcompany@mail.com</a>
@@ -64,14 +64,33 @@
                     </form>
                 </div>
             </div>
-            
+
             <div class="intro-image">
-                <img src="src/assets/img/screenshot1.jpg" alt="">
-                <img src="src/assets/img/screenshot2.jpg" alt="">
-                <img src="src/assets/img/screenshot3.jpg" alt="">
-                <img src="src/assets/img/screenshot4.jpg" alt="">
-                <img src="src/assets/img/screenshot5.jpg" alt="">
-                <img src="src/assets/img/screenshot6.jpg" alt="">
+                <!-- Левая колонка — едет ВВЕРХ -->
+                <div class="intro-image__col">
+                    <div class="intro-image__track track-up">
+                        <img src="src/assets/img/screenshot1.jpg" alt="">
+                        <img src="src/assets/img/screenshot3.jpg" alt="">
+                        <img src="src/assets/img/screenshot5.jpg" alt="">
+                        <!-- дубликат для бесшовности -->
+                        <img src="src/assets/img/screenshot1.jpg" alt="">
+                        <img src="src/assets/img/screenshot3.jpg" alt="">
+                        <img src="src/assets/img/screenshot5.jpg" alt="">
+                    </div>
+                </div>
+
+                <!-- Правая колонка — едет ВНИЗ -->
+                <div class="intro-image__col">
+                    <div class="intro-image__track track-down">
+                        <img src="src/assets/img/screenshot2.jpg" alt="">
+                        <img src="src/assets/img/screenshot4.jpg" alt="">
+                        <img src="src/assets/img/screenshot6.jpg" alt="">
+                        <!-- дубликат для бесшовности -->
+                        <img src="src/assets/img/screenshot2.jpg" alt="">
+                        <img src="src/assets/img/screenshot4.jpg" alt="">
+                        <img src="src/assets/img/screenshot6.jpg" alt="">
+                    </div>
+                </div>
             </div>
         </section>
 
