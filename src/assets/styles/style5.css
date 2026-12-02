@@ -295,6 +295,7 @@ body {
 }
 
 .footer {
+    
     width: calc(100% - 40px);
     margin: auto auto auto auto;
     background-color: #101828;

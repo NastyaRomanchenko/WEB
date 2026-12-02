@@ -157,6 +157,7 @@ body {
   flex-direction: column;
   justify-content: center;
   padding-top: 40px;
+  padding-left: 60px;
 }
 .intro-heading {
   font-size: 48px;
@@ -185,6 +186,7 @@ body {
   height: 640px;
   overflow: hidden;
   transform: rotate(-12deg);
+  margin-right: 40px;
 }
 .intro-image__col {
   height: 100%;
@@ -373,6 +375,7 @@ body {
 }
 
 .footer {
+  max-width: 1124px;
   width: calc(100% - 40px);
   margin: auto auto auto auto;
   background-color: #101828;
