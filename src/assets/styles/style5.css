@@ -112,7 +112,7 @@ body {
     width: 100%;
     max-width: 1280px;
     margin: -50px auto;
-    padding: 80px 40px;
+    padding: 80px 40px; 
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -129,6 +129,7 @@ body {
     flex-direction: column;
     justify-content: center;
     padding-top: 40px;
+    padding-left: 60px;
 }
 
 .intro-heading {
@@ -212,6 +213,7 @@ body {
 
 .intro-image {
     display: none;
+    margin-right: 40px; 
 }
 
 .services {
@@ -295,6 +297,7 @@ body {
 }
 
 .footer {
+    max-width: 1124px;
     width: calc(100% - 40px);
     margin: auto auto auto auto;
     background-color: #101828;
