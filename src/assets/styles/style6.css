@@ -558,23 +558,24 @@ body {
     color: #4776E6;
   }
   .intro {
-    display: block;
-    position: relative;
-    height: auto;
-    min-height: 500px;
-    margin-top: 0;
-    padding: 100px 30px 20px 40px;
-    background-color: #f2f3f7;
-    overflow: hidden;
+      display: block;
+      position: relative;
+      height: auto;
+      min-height: 500px;
+      margin-top: 0;
+      padding: 70px 20px 40px; 
+      background-image: none;
+      background-color: #f2f3f7;
+      overflow: hidden; 
   }
   .intro-content {
-    max-width: 55%;
-    padding-top: 0;
+      max-width: 55%;
+      position: relative;
+      z-index: 2;
   }
-  .intro-heading {
-    font-size: 36px;
-    margin-bottom: 16px;
-  }
+  .intro-heading { font-size: 32px;
+      line-height: 1.2;
+      word-wrap: break-word;}
   .intro-description {
     font-size: 14px;
     margin-bottom: 24px;
