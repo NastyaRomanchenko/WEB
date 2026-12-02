@@ -19,7 +19,9 @@ body {
 }
 
 .header {
-    position: relative;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
     top: 24px;
     z-index: 1000;
     
@@ -373,7 +375,6 @@ body {
     .burger-icon-close { display: none; } 
 
     .header-brand { justify-self: center; }
-    .header-brand img { height: 20px; }
 
     .main-nav { display: none; }
     .header-dropdown { display: none; }
@@ -521,7 +522,6 @@ body {
     .header__burger img { height: 20px; width: 30px; }
 
     .header-brand { justify-self: center; }
-    .header-brand img { height: 16px; }
 
     .info-email,
     .header-dropdown { display: none; }
