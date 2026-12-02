@@ -45,7 +45,9 @@ body {
 }
 
 .header {
-  position: relative;
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
   top: 24px;
   z-index: 1000;
   max-width: 1124px;
@@ -1176,9 +1178,6 @@ body {
   .header-brand {
     justify-self: center;
   }
-  .header-brand img {
-    height: 20px;
-  }
   .header-info {
     justify-self: end;
     gap: 0;
@@ -1524,9 +1523,6 @@ body {
   }
   .header-brand {
     justify-self: center;
-  }
-  .header-brand img {
-    height: 16px;
   }
   .info-email,
   .header-dropdown {
