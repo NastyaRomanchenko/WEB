@@ -475,17 +475,20 @@ body {
         height: auto;
         min-height: 500px;
         margin-top: 0;
-        padding: 40px 20px;
+        padding: 70px 20px 40px; 
         background-image: none;
         background-color: #f2f3f7;
         overflow: hidden; 
     }
     .intro-content {
         max-width: 55%;
-        padding-top: 0;
+        position: relative;
+        z-index: 2;
     }
-    .intro-heading { font-size: 36px; margin-bottom: 16px; }
-    .intro-description { font-size: 14px; margin-bottom: 24px; }
+    .intro-heading { font-size: 32px;
+        line-height: 1.2;
+        word-wrap: break-word;}
+    .intro-description { font-size: 14px; }
     .intro-form-box { padding: 20px; }
     .callback-form { flex-direction: column; align-items: flex-start; gap: 16px; }
     .btn-primary { max-width: fit-content; width: auto; white-space: nowrap; }
