@@ -13,7 +13,7 @@
     <header class="header">
         <label for="burger-toggle" class="header__burger" aria-label="Открыть меню">
             <img src="src/assets/img/menu.webp" alt="Меню" class="burger-icon-open">
-            <span class="burger-icon-close">✕</span> <!-- Крестик для закрытия -->
+            <span class="burger-icon-close">✕</span>
         </label>
         
         <a href="#" class="header-brand">
@@ -42,38 +42,47 @@
     </header>
 
     <main>
-        <section class="intro" id="hero">
-            <div class="intro-content">
-                <h1 class="intro-heading">
-                    Development of <span class="text-blue">mobile applications</span> and <span class="text-blue">web services</span> of any complexity
-                </h1>
-                <p class="intro-description">We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices.</p>
+       <section class="intro" id="hero">
+    <div class="intro__container">
+        
+        <div class="intro-content">
+            <h1 class="intro-heading">
+                Development of <span class="text-blue">mobile applications</span> and <span class="text-blue">web services</span> of any complexity
+            </h1>
+            <p class="intro-description">We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices.</p>
 
-                <div class="intro-form-box">
-                    <h2 class="form-heading">Leave your contacts and we will call you back within 30 minutes</h2>
-                    <form action="#" class="callback-form">
-                        <div class="input-group">
-                            <label for="intro-phone">Phone number</label>
-                            <input type="tel" id="intro-phone" name="phone" placeholder="+7 (111) 111-11-11">
-                        </div>
-                        <div class="input-group">
-                            <label for="intro-name">Full name</label>
-                            <input type="text" id="intro-name" name="name" placeholder="Ivan Ivanov">
-                        </div>
-                        <button type="submit" class="btn btn-primary">Get consultation</button>
-                    </form>
-                </div>
+            <div class="intro-form-box">
+                <h2 class="form-heading">Leave your contacts and we will call you back within 30 minutes</h2>
+                <form action="#" class="callback-form">
+                    <div class="input-group">
+                        <label for="intro-phone">Phone number</label>
+                        <input type="tel" id="intro-phone" name="phone" placeholder="+7 (111) 111-11-11">
+                    </div>
+                    <div class="input-group">
+                        <label for="intro-name">Full name</label>
+                        <input type="text" id="intro-name" name="name" placeholder="Ivan Ivanov">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Get consultation</button>
+                </form>
             </div>
-            
-            <div class="intro-image">
+        </div>
+
+        <!-- 6 КАРТИНОК В 2 КОЛОНКИ -->
+        <div class="intro-image">
+            <div class="intro-image__col">
                 <img src="src/assets/img/screenshot1.jpg" alt="">
-                <img src="src/assets/img/screenshot2.jpg" alt="">
                 <img src="src/assets/img/screenshot3.jpg" alt="">
-                <img src="src/assets/img/screenshot4.jpg" alt="">
                 <img src="src/assets/img/screenshot5.jpg" alt="">
+            </div>
+            <div class="intro-image__col">
+                <img src="src/assets/img/screenshot2.jpg" alt="">
+                <img src="src/assets/img/screenshot4.jpg" alt="">
                 <img src="src/assets/img/screenshot6.jpg" alt="">
             </div>
-        </section>
+        </div>
+
+    </div>
+</section>
 
         <section class="services" id="services">
             <div class="services__info">
