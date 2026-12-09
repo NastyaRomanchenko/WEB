@@ -22,12 +22,20 @@ function init() {
                         ]
                     },
                     {
+                        name: 'Virgo Mramor',
+                        hasChildren: false
+                    },
+                    {
                         name: 'Ulgran2',
                         hasChildren: true,
                         items: [
                             { name: 'SMT3', hasChildren: false, items: [] },
                             { name: 'SMT4', hasChildren: false, items: [] }
                         ]
+                    },
+                    {
+                        name: 'Virgo Glass',
+                        hasChildren: false
                     }
                 ]
             },
@@ -42,6 +50,10 @@ function init() {
                             { name: 'SMT5', hasChildren: false, items: [] },
                             { name: 'SMT6', hasChildren: false, items: [] }
                         ]
+                    },
+                    {
+                        name: 'Virgo Mramor',
+                        hasChildren: false
                     }
                 ]
             }
